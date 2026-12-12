@@ -8,7 +8,7 @@
 
 《吉林·咫尺万象》—— 冷是底色，暖是吉林
 
-[📽 无声预览](assets/jilin_preview_silent.mp4) · [🗂 37 镜分镜](assets/storyboard.jpg) · [📝 全部提示词](examples/jilin/提示词.md)
+[📽 成片预览（带配乐）](assets/jilin_preview.mp4) · [🗂 37 镜分镜](assets/storyboard.jpg) · [📝 全部提示词](examples/jilin/提示词.md)
 
 </div>
 
@@ -109,7 +109,8 @@ examples/jilin/
   scene-bank.json            吉林 37 镜：名字、英文、出图提示词、运动提示词、窗口
   film.json                  片头片尾、印章、字体配置
   提示词.md                   可以直接分享的全部提示词
-assets/                      预览、分镜、动图
+assets/                      成片预览、分镜、动图
+LICENSE                      MIT（代码、文档、提示词）
 ```
 
 ## 发出去之前
@@ -117,9 +118,13 @@ assets/                      预览、分镜、动图
 - 国内平台发 AI 内容要打开"AI 生成"声明。正文里大方写出来，比如"画面由 AI 生成，想家是真的"。
 - 模型署名只写真正用到的，按分工写清楚。
 - @ 官方文旅号前先搜准名字，比如吉林省文旅叫"悠游吉林"。
-- 配乐来自 circular-world-film 自带的参考曲，版权来源不确定，商用或平台提示侵权时换成你有授权的音乐。本仓库不包含音频，预览视频是无声的。
+- 配乐来自 circular-world-film 自带的参考曲（装好那个 skill 后渲染脚本会自动使用），原作者没有说明音乐来源和授权，所以本仓库不单独提供音频文件。商用或平台提示侵权时，换成你有授权的音乐（`film.json` 里填 `audio`）。
 
 更多文案模板见 [`references/publishing.md`](references/publishing.md)。
+
+## 协议
+
+代码、文档、提示词和示例数据采用 [MIT](LICENSE)，随便用、随便改，保留署名即可。预览视频里的配乐属于第三方，不在 MIT 范围内。
 
 ## 致谢
 
